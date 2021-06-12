@@ -1,0 +1,1 @@
+Este apartado de git nos servira para poder generar un chat bot de seguimiento para compras, de un usuario el cual puede saber o no saber que quiere comparar en nuestro negocio, con lo cual utilizaremos las tecnologias de la administracion de software para lograr el objetivo
